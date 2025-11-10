@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|d:\\users\\17001\\desktop\\2025-2026.1_work\\cd\\ar cd\\assets\\cd\\autoplayrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|solutionrelative:assets\\cd\\autoplayrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\assets\\cd\\arrecordplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|solutionrelative:assets\\cd\\arrecordplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\assets\\cd\\simpleautoplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ECB69CA-AE0B-A7DE-8B39-D4183D1CCE6C}|Assembly-CSharp.csproj|solutionrelative:assets\\cd\\simpleautoplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoPlayRecord.cs",
+              "DocumentMoniker": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\AutoPlayRecord.cs",
+              "RelativeDocumentMoniker": "Assets\\cd\\AutoPlayRecord.cs",
+              "ToolTip": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\AutoPlayRecord.cs",
+              "RelativeToolTip": "Assets\\cd\\AutoPlayRecord.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwHsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:43:13.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimpleAutoPlay.cs",
+              "DocumentMoniker": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\SimpleAutoPlay.cs",
+              "RelativeDocumentMoniker": "Assets\\cd\\SimpleAutoPlay.cs",
+              "ToolTip": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\SimpleAutoPlay.cs",
+              "RelativeToolTip": "Assets\\cd\\SimpleAutoPlay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:37:19.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ARRecordPlayer.cs",
+              "DocumentMoniker": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\ARRecordPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\cd\\ARRecordPlayer.cs",
+              "ToolTip": "D:\\Users\\17001\\Desktop\\2025-2026.1_work\\cd\\AR cd\\Assets\\cd\\ARRecordPlayer.cs",
+              "RelativeToolTip": "Assets\\cd\\ARRecordPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:24:23.189Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
